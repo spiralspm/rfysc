@@ -1,4 +1,4 @@
-var api = "https://oecd-indicate-receipt-noon.trycloudflare.com/api/channels"
+var api = "https://trust-invitation-cheapest-rentals.trycloudflare.com/api/channels"
 
 var channels = [];
 
