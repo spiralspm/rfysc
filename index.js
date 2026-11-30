@@ -1,6 +1,6 @@
 // stay out my code ;)
 
-const BASE = "https://trust-invitation-cheapest-rentals.trycloudflare.com/"
+const BASE = "https://cir-got-curriculum-enzyme.trycloudflare.com/"
 const API = BASE + "api/channels";
 const API_FASTEST = BASE + "api/fastest";
 
