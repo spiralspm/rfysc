@@ -1,4 +1,4 @@
-var api = "https://trust-invitation-cheapest-rentals.trycloudflare.com/api/channels"
+var api = "https://cir-got-curriculum-enzyme.trycloudflare.com/api/channels"
 
 var channels = [];
 
